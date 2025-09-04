@@ -1,0 +1,10 @@
+# Python virtual environment
+.venv/
+
+# Large data and model files
+data.txt
+model
+
+# Python cache
+__pycache__/
+*.pyc
